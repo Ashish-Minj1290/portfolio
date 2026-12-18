@@ -24,7 +24,7 @@ export default function Projects() {
         id="projects-title"
         eyebrow="Projects"
         title="Things I&rsquo;ve <em>built and shipped</em>"
-        intro="Three projects, each deployed as a live app — with the problem, the approach and what it demonstrates."
+        intro={`${projects.length} projects, each deployed as a live app — with the problem, the approach and what it demonstrates.`}
       />
 
       <div className="proj-filters" role="group" aria-label="Filter projects by topic">
