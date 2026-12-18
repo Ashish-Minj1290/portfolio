@@ -1,93 +1,142 @@
-# Bioluminescent Portfolio — "Living Canopy"
+<div align="center">
 
-A personal portfolio for a B.Tech student, built as a dark garden that lights up as
-you move through it. Six independently-routed pages, heavy but budgeted animation,
-fully responsive, dark-only by design.
+<img src="assets/logo/mark.svg" alt="Bioluminescent leaf logo" width="72" />
 
-Built with **React + Vite + React Router + Framer Motion**. Particle system is
-hand-written Canvas (no library).
+# Ashish Minj — Portfolio
+
+**AI & ML Developer · B.Tech, MNNIT Allahabad**
+
+*I build AI systems you can trust, audit and explain.*
+
+<a href="https://portfolio-chi-pied-0dfgr4u8md.vercel.app"><img alt="Visit the live portfolio" src="https://img.shields.io/badge/Live%20Portfolio-Visit%20site-5ce1e6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0f1a" /></a>
+
+<img alt="React 18" src="https://img.shields.io/badge/React-18-61dafb?style=flat-square&logo=react&logoColor=white&labelColor=121a29" />
+<img alt="Vite 5" src="https://img.shields.io/badge/Vite-5-9a7cff?style=flat-square&logo=vite&logoColor=white&labelColor=121a29" />
+<img alt="Framer Motion" src="https://img.shields.io/badge/Framer%20Motion-11-ff8fd0?style=flat-square&logo=framer&logoColor=white&labelColor=121a29" />
+<img alt="Deployed on Vercel" src="https://img.shields.io/badge/Deployed%20on-Vercel-eaf6ff?style=flat-square&logo=vercel&logoColor=white&labelColor=121a29" />
+
+**[🌐 Live site](https://portfolio-chi-pied-0dfgr4u8md.vercel.app)** ·
+**[📂 Projects](https://portfolio-chi-pied-0dfgr4u8md.vercel.app/projects)** ·
+**[📄 Résumé](https://portfolio-chi-pied-0dfgr4u8md.vercel.app/resume)** ·
+**[✉️ Contact](https://portfolio-chi-pied-0dfgr4u8md.vercel.app/contact)**
+
+<br />
+
+<a href="https://portfolio-chi-pied-0dfgr4u8md.vercel.app">
+  <img src="docs/media/home.jpg" alt="Home page of the portfolio: a dark bioluminescent garden with the headline 'I build AI systems you can trust, audit and explain.'" width="100%" />
+</a>
+
+</div>
 
 ---
 
-## Quick start
+## ✨ About
+
+A personal portfolio designed as a **bioluminescent night garden** — a dark canopy that lights up as you
+move through it. It showcases my work in applied AI and machine learning: retrieval-augmented generation,
+multi-agent systems, graph neural networks and validated, explainable ML.
+
+Every page is hand-built: the flora are inline SVG, the drifting spores are a hand-written canvas particle
+system, and every animation has a reduced-motion fallback.
+
+## 🚀 Featured projects
+
+| Project | What it does | Links |
+|---|---|---|
+| **TrustChain AI** | A loan decision engine that audits its own decisions, with a SHA-256 hash-chained ledger and trust that learns from outcomes | [Live](https://trust-chain-ai-black.vercel.app) · [Code](https://github.com/Ashish-Minj1290/TrustChainAI) |
+| **SupplyGraph Intelligence** | Temporal heterogeneous GNN (HGT + GRU) that forecasts supplier disruptions 1–3 weeks ahead | [Live](https://supply-chain-graph-plum.vercel.app) · [Code](https://github.com/Ashish-Minj1290/supplyChainGraph) |
+| **Legal Advisor RAG** | OCR + TF-IDF retrieval with LangGraph reasoning for evidence-grounded answers over legal PDFs | [Live](https://jkemrwpqirlv9dapxzqgjx.streamlit.app/) |
+| **ORAEON** | Four cooperating agents (Search, Reader, Writer, Critic) that research and critique their own briefs | [Live](https://multiagentsystem-ippyvdh9y9vbur8zkquxbu.streamlit.app/) |
+| **Heart Stroke Prediction** | Cross-validated logistic-regression risk model with a decision-support UI | [Live](https://ashish-minj1290-ml-project2025a1-app-bsjm38.streamlit.app/) |
+
+Full case studies — problem, approach, highlights and stack — are on the
+[Projects page](https://portfolio-chi-pied-0dfgr4u8md.vercel.app/projects).
+
+## 🌿 Features
+
+- **Seven routed pages** — Home, About, Projects (filterable), Project case studies, Skills, Résumé and Contact, plus a custom 404
+- **Contact form that reaches my inbox** — validated form delivered via [Web3Forms](https://web3forms.com), with a Gmail fallback
+- **Print-ready résumé** — `Ctrl/Cmd + P` on the Résumé page produces a clean PDF
+- **Motion with restraint** — parallax flora, a cursor light source and page transitions, all disabled under `prefers-reduced-motion`
+- **Fast** — every route is lazy-loaded, vendor code is split into long-cached chunks, and all imagery is inline SVG
+- **Accessible** — skip link, visible focus rings, focus-trapped mobile menu, labelled form errors and focus moved to `<main>` on navigation
+
+## 🛠️ Tech stack
+
+| Area | Tools |
+|---|---|
+| Framework | React 18, React Router 6 |
+| Build | Vite 5 |
+| Animation | Framer Motion, hand-written Canvas particle system |
+| Styling | Plain CSS with design tokens (`src/styles/tokens.css`) |
+| Contact | Web3Forms |
+| Hosting | Vercel (auto-deploys from `main`) |
+
+## 💻 Run it locally
+
+**Requirements:** Node.js 18 or newer.
 
 ```bash
+git clone https://github.com/Ashish-Minj1290/portfolio.git
+cd portfolio
 npm install
-npm run dev        # http://localhost:5173
-npm run build      # -> dist/
-npm run preview    # serve the production build
 ```
 
-Node 18+ recommended.
+Create a `.env` file in the project root for the contact form (get a free key at [web3forms.com](https://web3forms.com)):
 
----
+```env
+VITE_WEB3FORMS_KEY=your_web3forms_access_key
+```
 
-## Routes
+Then:
 
-| Path | Page | Notes |
-|---|---|---|
-| `/` | Home | Parallax flora hero, cursor light-source, bento grid |
-| `/about` | About | Bio, timeline, sticky fact card |
-| `/projects` | Projects | Filterable grid (topic chips) |
-| `/projects/:slug` | Project detail | Problem / approach / highlights / stack / prev-next |
-| `/skills` | Skills | Glowing skill clusters, interests, certifications |
-| `/resume` | Résumé | On-screen + **print-styled** (Ctrl/Cmd-P gives a clean PDF) |
-| `/contact` | Contact | Validated form → opens mail client; social links |
-| `*` | 404 | "Lost in the garden" |
+```bash
+npm run dev        # start the dev server at http://localhost:5173
+npm run build      # production build into dist/
+npm run preview    # serve the production build locally
+```
 
-Deep links work on Netlify (`public/_redirects`) and Vercel (`vercel.json`). For
-other hosts, add an SPA fallback to `index.html`.
+> Without a key the site still runs; the contact form falls back to opening Gmail.
 
----
+## 📁 Project structure
 
-## Make it yours
+```
+├── public/              # favicon, résumé PDF, Netlify redirects
+├── assets/              # source SVG library: logo, flora, textures
+├── docs/                # design system and README media
+└── src/
+    ├── components/      # Navbar, Flora, SporeField, Reveal, GlowCard …
+    ├── data/            # all site content: profile, projects, skills, résumé
+    ├── hooks/           # useInView, useParallax, usePointerGlow …
+    ├── pages/           # one file per route
+    └── styles/          # tokens, base, layout and page styles
+```
 
-All content is data — no need to touch components:
+All content lives in `src/data/`, so updating the site rarely means touching a component:
 
-| File | What's in it |
+| File | Contents |
 |---|---|
-| `src/data/profile.js` | Name, role, socials, hero copy, about text, timeline, **nav routes** |
-| `src/data/projects.js` | Project catalogue + per-project case-study fields |
-| `src/data/skills.js` | Skill clusters + areas of interest |
-| `src/data/resume.js` | Structured résumé (also used by the print view) |
-| `src/styles/tokens.css` | Full palette, type, spacing, motion, glow tokens |
+| `profile.js` | Name, role, socials, about text, timeline |
+| `projects.js` | Project catalogue and case-study fields |
+| `skills.js` | Skill clusters and interests |
+| `resume.js` | Structured résumé (also drives the print view) |
 
-Other tweaks:
+The full design system is documented in [`docs/DESIGN-SYSTEM.md`](docs/DESIGN-SYSTEM.md).
 
-- **Résumé PDF** — `public/resume.pdf` is your résumé; replace the file to update
-  the download button.
-- **Photo** — in `src/pages/About.jsx`, swap the `<Bloom />` in `.about-portrait__frame`
-  for `<img src="/me.jpg" alt="Ashish Minj" />`.
-- **Project screenshots / source links** — add `images: [{ src, alt }]` and a
-  `links.github` URL to a project in `projects.js`; the "Screens" gallery and the
-  "Source" button appear automatically.
-- **Contact backend** — `Contact.jsx` currently builds a `mailto:`. Point `onSubmit`
-  at Formspree, a serverless function, or your API instead.
-- **Content source** — all copy in `src/data/*` is drawn from `resume_off2.pdf`; keep the
-  two in sync when you update your résumé.
+## ☁️ Deployment
 
----
+The site is deployed on **Vercel** and redeploys automatically on every push to `main`.
+`vercel.json` rewrites all routes to `index.html` so deep links such as `/projects/trustchain-ai` work.
+Set `VITE_WEB3FORMS_KEY` under *Project → Settings → Environment Variables* in Vercel.
 
-## Performance notes (target: interactive < 1s)
+## 📬 Contact
 
-- Every route is `React.lazy`'d; `react`/`router` and `framer-motion` are split into
-  their own long-cached chunks (`vite.config.js`).
-- One fixed `<canvas>` for particles: DPR capped at 1.5, count scaled to viewport
-  (24–90), animation **paused when the tab is hidden**, static frame for reduced motion.
-- Fonts load with `display=swap` and `preconnect`; no blocking webfont.
-- All imagery is inline SVG (`src/components/Flora.jsx`) — no raster assets on the
-  critical path.
-- Parallax, pointer-glow and sway all run on `transform`/`opacity` only and are
-  disabled under `prefers-reduced-motion` (also honoured in CSS).
+<a href="https://portfolio-chi-pied-0dfgr4u8md.vercel.app/contact"><img alt="Portfolio contact page" src="https://img.shields.io/badge/Portfolio-Contact%20form-5ce1e6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0f1a" /></a>
+<a href="https://www.linkedin.com/in/ashish-minj-b1538b297/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Ashish%20Minj-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:aasishtoppo1290@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-aasishtoppo1290%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/Ashish-Minj1290"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Ashish--Minj1290-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-The source SVG asset library and the full design system live in `assets/` and
-`docs/DESIGN-SYSTEM.md`. The three original mockups are in `mockups/`.
-
----
-
-## Accessibility
-
-Skip link, visible focus rings, `aria-current` nav, focus-trapped mobile menu with
-`Esc` to close, form fields wired to `aria-invalid` / `aria-describedby`, progress
-bars with `role="progressbar"`, route changes move focus to `<main>`, and every
-motion effect has a reduced-motion path.
+<div align="center">
+<br />
+<sub>Designed and built by Ashish Minj · Open to AI/ML and analytics opportunities</sub>
+</div>
