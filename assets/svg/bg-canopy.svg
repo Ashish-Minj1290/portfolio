@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Bioluminescent garden background">
+  <defs>
+    <linearGradient id="bg-canopy-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#04070D"/>
+      <stop offset="42%" stop-color="#0A0F1A"/>
+      <stop offset="78%" stop-color="#0C1220"/>
+      <stop offset="100%" stop-color="#0E1626"/>
+    </linearGradient>
+    <radialGradient id="bg-canopy-glowC" cx="18%" cy="26%" r="42%">
+      <stop offset="0%" stop-color="#5CE1E6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#5CE1E6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bg-canopy-glowV" cx="82%" cy="18%" r="46%">
+      <stop offset="0%" stop-color="#9A7CFF" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#9A7CFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bg-canopy-glowA" cx="60%" cy="96%" r="55%">
+      <stop offset="0%" stop-color="#FFC46B" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FFC46B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bg-canopy-pool" cx="50%" cy="112%" r="60%">
+      <stop offset="0%" stop-color="#5CE1E6" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#2BA8C9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#2BA8C9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#bg-canopy-sky)"/>
+  <rect width="1440" height="900" fill="url(#bg-canopy-glowC)"/>
+  <rect width="1440" height="900" fill="url(#bg-canopy-glowV)"/>
+  <rect width="1440" height="900" fill="url(#bg-canopy-glowA)"/>
+  <rect width="1440" height="900" fill="url(#bg-canopy-pool)"/>
+  <!-- faint canopy silhouettes -->
+  <g fill="#0A121E" opacity="0.9">
+    <path d="M0 0h1440v120c-120 40-220-30-360 10S840 200 720 150 440 60 300 110 90 150 0 120Z"/>
+  </g>
+  <g stroke="#5CE1E6" stroke-width="1" opacity="0.10" fill="none">
+    <path d="M120 0c20 60-10 120 20 190s70 90 40 160"/>
+    <path d="M1320 0c-20 70 20 130-20 200s-60 100-30 170"/>
+    <path d="M700 0c0 80 30 130 10 210"/>
+  </g>
+  <!-- scattered distant spores -->
+  <g fill="#EAF6FF">
+    <circle cx="200" cy="140" r="1.4" opacity="0.5"/><circle cx="330" cy="90" r="1" opacity="0.35"/>
+    <circle cx="520" cy="200" r="1.6" opacity="0.55"/><circle cx="760" cy="120" r="1" opacity="0.3"/>
+    <circle cx="980" cy="170" r="1.3" opacity="0.45"/><circle cx="1140" cy="80" r="1" opacity="0.3"/>
+    <circle cx="1280" cy="220" r="1.6" opacity="0.5"/><circle cx="90" cy="300" r="1.2" opacity="0.4"/>
+    <circle cx="1360" cy="360" r="1.3" opacity="0.4"/><circle cx="640" cy="320" r="1" opacity="0.3"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Bioluminescent leaf mark">
+  <defs>
+    <radialGradient id="bg-mark-core" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#EAF6FF"/>
+      <stop offset="35%" stop-color="#5CE1E6"/>
+      <stop offset="75%" stop-color="#9A7CFF"/>
+      <stop offset="100%" stop-color="#6C4CE0"/>
+    </radialGradient>
+    <linearGradient id="bg-mark-leaf" x1="12" y1="6" x2="52" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5CE1E6"/>
+      <stop offset="60%" stop-color="#9A7CFF"/>
+      <stop offset="100%" stop-color="#FF8FD0"/>
+    </linearGradient>
+    <filter id="bg-mark-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path filter="url(#bg-mark-glow)"
+        d="M32 4C18 12 9 24 9 38c0 12 9 22 23 22s23-10 23-22C55 24 46 12 32 4Z"
+        fill="none" stroke="url(#bg-mark-leaf)" stroke-width="2.4" opacity="0.9"/>
+  <path d="M32 9c-2 10-2 22 0 46" stroke="url(#bg-mark-leaf)" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M32 22c5 2 9 5 12 10M32 34c-6 2-10 6-12 11M32 30c4 1 7 3 10 7" stroke="#5CE1E6" stroke-width="1.4" stroke-linecap="round" opacity="0.5"/>
+  <circle cx="32" cy="33" r="7.5" fill="url(#bg-mark-core)" filter="url(#bg-mark-glow)"/>
+  <circle cx="32" cy="33" r="3" fill="#EAF6FF"/>
+</svg>

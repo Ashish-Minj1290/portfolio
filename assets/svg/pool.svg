@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" fill="none" role="img" aria-label="Glowing plankton pool">
+  <defs>
+    <radialGradient id="bg-pool-body" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5CE1E6" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#2BA8C9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#2BA8C9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bg-pool-rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5CE1E6"/><stop offset="50%" stop-color="#9A7CFF"/><stop offset="100%" stop-color="#5CE1E6"/>
+    </linearGradient>
+    <filter id="bg-pool-blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+  <ellipse cx="300" cy="130" rx="270" ry="86" fill="url(#bg-pool-body)"/>
+  <ellipse cx="300" cy="130" rx="230" ry="66" stroke="url(#bg-pool-rim)" stroke-width="1.5" opacity="0.5"/>
+  <ellipse cx="300" cy="130" rx="150" ry="40" stroke="#EAF6FF" stroke-width="1" opacity="0.25"/>
+  <g filter="url(#bg-pool-blur)" fill="#EAF6FF">
+    <circle cx="230" cy="120" r="2.5" opacity="0.8"/><circle cx="360" cy="140" r="2" opacity="0.7"/>
+    <circle cx="300" cy="105" r="1.8" opacity="0.6"/><circle cx="270" cy="150" r="2.2" opacity="0.7"/>
+    <circle cx="400" cy="118" r="1.6" opacity="0.5"/><circle cx="190" cy="140" r="1.6" opacity="0.5"/>
+  </g>
+</svg>

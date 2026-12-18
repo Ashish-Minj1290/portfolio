@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 80" preserveAspectRatio="none" fill="none" role="img" aria-label="Trailing luminous vine divider">
+  <defs>
+    <linearGradient id="bg-vine-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5CE1E6" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#5CE1E6"/>
+      <stop offset="50%" stop-color="#9A7CFF"/>
+      <stop offset="80%" stop-color="#FF8FD0"/>
+      <stop offset="100%" stop-color="#FF8FD0" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="bg-vine-glow" x="-10%" y="-200%" width="120%" height="500%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path filter="url(#bg-vine-glow)" d="M0 40C120 10 200 70 320 40s200-50 320-20 240 40 360 10 180-30 200-20" stroke="url(#bg-vine-line)" stroke-width="2" stroke-linecap="round"/>
+  <g fill="#EAF6FF">
+    <circle cx="160" cy="30" r="2.4" opacity="0.8"/><circle cx="320" cy="40" r="3" opacity="0.9"/>
+    <circle cx="520" cy="24" r="2.2" opacity="0.7"/><circle cx="700" cy="46" r="3" opacity="0.9"/>
+    <circle cx="900" cy="28" r="2.4" opacity="0.8"/><circle cx="1040" cy="40" r="2.6" opacity="0.8"/>
+  </g>
+  <g stroke="#9A7CFF" stroke-width="1.4" opacity="0.5" fill="none">
+    <path d="M320 40c-8 10-6 20 4 26M700 46c8-10 6-20-4-26M900 28c-6-10-2-18 8-22"/>
+  </g>
+</svg>

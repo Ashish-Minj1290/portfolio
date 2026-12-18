@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" fill="none" role="img" aria-label="Portfolio wordmark">
+  <defs>
+    <radialGradient id="bg-wm-core" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#EAF6FF"/><stop offset="35%" stop-color="#5CE1E6"/>
+      <stop offset="75%" stop-color="#9A7CFF"/><stop offset="100%" stop-color="#6C4CE0"/>
+    </radialGradient>
+    <linearGradient id="bg-wm-leaf" x1="12" y1="6" x2="52" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5CE1E6"/><stop offset="60%" stop-color="#9A7CFF"/><stop offset="100%" stop-color="#FF8FD0"/>
+    </linearGradient>
+    <filter id="bg-wm-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path filter="url(#bg-wm-glow)" d="M32 4C18 12 9 24 9 38c0 12 9 22 23 22s23-10 23-22C55 24 46 12 32 4Z"
+        fill="none" stroke="url(#bg-wm-leaf)" stroke-width="2.4" opacity="0.9"/>
+  <path d="M32 9c-2 10-2 22 0 46" stroke="url(#bg-wm-leaf)" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <circle cx="32" cy="33" r="7" fill="url(#bg-wm-core)" filter="url(#bg-wm-glow)"/>
+  <circle cx="32" cy="33" r="2.6" fill="#EAF6FF"/>
+  <!-- Replace the text below with your real name -->
+  <text x="74" y="34" font-family="'Clash Display','Space Grotesk',system-ui,sans-serif" font-size="22" font-weight="700" letter-spacing="0.5" fill="#EAF6FF">YOUR NAME</text>
+  <text x="74" y="50" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" letter-spacing="3" fill="#7A8B9E">B.TECH · CREATIVE DEV</text>
+</svg>

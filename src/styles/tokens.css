@@ -1,0 +1,74 @@
+/* ============================================================
+   Bioluminescent Garden — design tokens
+   Single deliberate visual world: a dark night garden.
+   Full rationale in docs/DESIGN-SYSTEM.md
+   ============================================================ */
+:root {
+  color-scheme: dark;
+
+  /* --- base / surfaces --- */
+  --abyss: #04070d;
+  --soil: #0a0f1a;
+  --loam: #121a29;
+  --moss: #1a2333;
+  --line: #26324a;
+  --line-2: #33425f;
+
+  /* --- text --- */
+  --halo: #eaf6ff;
+  --mist: #b7c4d6;
+  --dim: #7a8ca1;
+  --faint: #4c5b70;
+
+  /* --- bioluminescent accents --- */
+  --cyan: #5ce1e6;
+  --cyan-dk: #2ba8c9;
+  --violet: #9a7cff;
+  --violet-dk: #6c4ce0;
+  --amber: #ffc46b;
+  --amber-dk: #e0912f;
+  --bloom: #ff8fd0;
+
+  --cyan-glow: rgba(92, 225, 230, 0.55);
+  --violet-glow: rgba(154, 124, 255, 0.5);
+  --amber-glow: rgba(255, 196, 107, 0.45);
+  --bloom-glow: rgba(255, 143, 208, 0.4);
+
+  /* --- gradients --- */
+  --grad-aurora: linear-gradient(115deg, #5ce1e6 0%, #9a7cff 52%, #ff8fd0 100%);
+  --grad-cta: linear-gradient(135deg, #2ba8c9, #6c4ce0);
+  --grad-canopy: linear-gradient(180deg, #04070d 0%, #0a0f1a 45%, #0c1220 100%);
+
+  /* --- radius --- */
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 22px;
+  --r-xl: 30px;
+  --r-pill: 999px;
+
+  /* --- elevation & glow --- */
+  --e-1: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 10px 30px -16px rgba(0, 0, 0, 0.75);
+  --e-2: 0 24px 60px -24px rgba(0, 0, 0, 0.8);
+  --glow-cyan: 0 0 0 1px rgba(92, 225, 230, 0.28), 0 0 34px -6px rgba(92, 225, 230, 0.5);
+  --glow-violet: 0 0 0 1px rgba(154, 124, 255, 0.26), 0 0 34px -6px rgba(154, 124, 255, 0.46);
+  --glow-amber: 0 0 0 1px rgba(255, 196, 107, 0.24), 0 0 30px -6px rgba(255, 196, 107, 0.42);
+
+  /* --- motion --- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast: 160ms;
+  --dur-mid: 320ms;
+  --dur-slow: 640ms;
+
+  /* --- type --- */
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --font-body: "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", "Menlo", monospace;
+
+  /* --- layout --- */
+  --maxw: 1160px;
+  --maxw-prose: 68ch;
+  --pad-x: clamp(20px, 5vw, 64px);
+  --nav-h: 72px;
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" fill="none" role="img" aria-label="Floating lily pad">
+  <defs>
+    <radialGradient id="bg-lily-body" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#123141"/><stop offset="70%" stop-color="#0C2230"/><stop offset="100%" stop-color="#081820"/>
+    </radialGradient>
+    <linearGradient id="bg-lily-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5CE1E6"/><stop offset="100%" stop-color="#9A7CFF"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="98" rx="60" ry="12" fill="#5CE1E6" opacity="0.12"/>
+  <path d="M80 20c33 0 58 20 58 44S113 108 80 108 22 88 22 64c0-8 3-16 8-22l10 14 8-18 12 12 8-20 12 16Z" fill="url(#bg-lily-body)" stroke="url(#bg-lily-rim)" stroke-width="1.6"/>
+  <path d="M80 26c-6 14-6 30 0 60" stroke="#5CE1E6" stroke-width="1" opacity="0.3"/>
+  <g fill="#EAF6FF"><circle cx="60" cy="52" r="1.6" opacity="0.6"/><circle cx="100" cy="70" r="1.6" opacity="0.6"/><circle cx="82" cy="44" r="1.4" opacity="0.5"/></g>
+</svg>

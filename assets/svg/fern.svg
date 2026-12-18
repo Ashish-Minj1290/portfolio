@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 220" fill="none" role="img" aria-label="Luminous fern frond">
+  <defs>
+    <linearGradient id="bg-fern-stem" x1="0" y1="1" x2="0.4" y2="0">
+      <stop offset="0%" stop-color="#2BA8C9" stop-opacity="0.3"/>
+      <stop offset="55%" stop-color="#5CE1E6"/>
+      <stop offset="100%" stop-color="#9A7CFF"/>
+    </linearGradient>
+    <filter id="bg-fern-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#bg-fern-glow)" stroke="url(#bg-fern-stem)" stroke-width="2.4" stroke-linecap="round" fill="none">
+    <path d="M80 214C78 150 84 92 120 30c-18 42-52 60-52 60M120 30S96 46 92 78M120 30c-14 4-30 20-36 44"/>
+    <path d="M78 176c-16-6-28-4-40 6M82 150c14-8 22-22 22-40M76 128c-14-4-24 0-34 12M84 108c12-8 18-20 18-36M74 92c-12-2-20 2-28 12M86 76c10-6 14-16 14-28"/>
+  </g>
+  <g fill="#EAF6FF">
+    <circle cx="120" cy="30" r="2.6" opacity="0.9"/><circle cx="92" cy="78" r="1.8" opacity="0.6"/>
+    <circle cx="104" cy="52" r="1.6" opacity="0.6"/><circle cx="70" cy="120" r="1.6" opacity="0.5"/>
+    <circle cx="46" cy="176" r="1.6" opacity="0.5"/>
+  </g>
+</svg>
